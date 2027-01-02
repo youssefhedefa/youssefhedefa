@@ -8,7 +8,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub Activity, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 9, Total Commits  (12 mo) : 50, Total PRs: 47, Total PRs Merged: 43, Total PRs Reviewed: 0, Total Issues: 1, Contributed to (12 mo): 2</desc>
+        <desc id="descId">Total Stars Earned: 9, Total Commits  (12 mo) : 50, Total PRs: 47, Total PRs Merged: 43, Total PRs Reviewed: 0, Total Issues: 1, Contributed to (12 mo): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -258,7 +258,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >2</text>
+      >1</text>
     </g>
   </g>
     </svg>
